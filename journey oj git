@@ -1,0 +1,24 @@
+My journey of learning Git and GitHub from beginner to advanced, with practical commands, examples, and hands-on projects.
+# Git & GitHub – Beginner to Advanced
+
+This repository documents my journey of learning Git and GitHub from the basics to advanced concepts.
+
+I will practice Git commands, version control, repository management, branching, merging, resolving conflicts, and collaborating with developers.
+
+## Topics Covered
+- Introduction to Git and GitHub
+- Git installation and configuration
+- Creating repositories (`git init`)
+- Checking repository status (`git status`)
+- Tracking files (`git add`)
+- Saving changes (`git commit`)
+- Branching (`git branch`)
+- Switching branches (`git switch`)
+- Merging branches (`git merge`)
+- Handling merge conflicts
+- Connecting local repositories to GitHub
+- Pushing and pulling code
+- Cloning repositories
+- Working with remote repositories
+
+**Goal:** Build strong version control skills and develop a practical understanding of Git and GitHub for software development and cybersecurity projects.
